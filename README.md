@@ -102,7 +102,7 @@ Meurasa_petShop/
 > Prasyarat: PHP ≥ 8.2 + ekstensi `mongodb`, Composer 2, Node.js ≥ 18, dan MongoDB berjalan di `127.0.0.1:27017`. Lihat [Instalasi Lengkap](#instalasi-lengkap) bila belum terpasang.
 
 ```bash
-git clone https://github.com/<username>/Meurasa_petShop.git
+git clone https://github.com/rajirahmatalkhalik-usk/Meurasa_petShop.git
 cd Meurasa_petShop
 
 # Backend
