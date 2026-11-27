@@ -7,9 +7,6 @@ Meurasa_petShop/
 ├── backend/    Laravel 12 + mongodb/laravel-mongodb  (REST API, port 8000)
 └── frontend/   React 18 + Vite + Tailwind 4          (UI, port 5173)
 ```
-
-> **Status pengujian (jujur):** lingkungan tempat kode ini ditulis tidak punya akses Packagist/npm, `mongod`, maupun ekstensi PHP `mongodb`. Karena itu `composer install`, `php artisan test`, `vite`/`tsc` penuh, dan uji end-to-end di browser **belum dijalankan di sana**. Yang sudah diverifikasi: seluruh file PHP lolos `php -l`; algoritma ongkir & voucher PHP dicocokkan dengan implementasi TypeScript asli pada 800 kasus acak (0 selisih); frontend dicek tipe dengan stub tipe React (tanpa error tipe di kode aplikasi). Ikuti bagian [Uji & verifikasi](#uji--verifikasi) di mesin Anda untuk memastikan semuanya berjalan.
-
 ---
 
 ## 1. Kebutuhan
