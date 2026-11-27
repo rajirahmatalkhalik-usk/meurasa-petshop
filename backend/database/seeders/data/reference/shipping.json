@@ -1,0 +1,226 @@
+{
+ "store": {
+  "lat": 5.5613,
+  "lng": 95.3335
+ },
+ "roadFactor": 1.3,
+ "volumetricDivisor": 6000,
+ "maxKgPerPackage": 20,
+ "extraPackageFee": 3000,
+ "sameDayCutoff": 15,
+ "methods": [
+  {
+   "id": "meurasa-ba",
+   "name": "Kurir Meurasa (Banda Aceh)",
+   "zones": [
+    "banda"
+   ],
+   "base": 8000,
+   "perKm": 600,
+   "perKg": 1500,
+   "min": 8000,
+   "max": 15000,
+   "eta": "Hari ini – besok",
+   "freeDistance": 2
+  },
+  {
+   "id": "meurasa-sekitar",
+   "name": "Kurir Meurasa (Sekitar Banda Aceh)",
+   "zones": [
+    "sekitar"
+   ],
+   "base": 12000,
+   "perKm": 700,
+   "perKg": 2000,
+   "min": 12000,
+   "max": 25000,
+   "eta": "1–2 hari",
+   "freeDistance": 5
+  },
+  {
+   "id": "sameday",
+   "name": "Kurir Lokal Same Day",
+   "zones": [
+    "banda",
+    "sekitar"
+   ],
+   "base": 15000,
+   "perKm": 900,
+   "perKg": 2000,
+   "min": 15000,
+   "max": 35000,
+   "eta": "Hari ini, ±3–5 jam",
+   "freeDistance": 2
+  },
+  {
+   "id": "ambil",
+   "name": "Ambil di Toko",
+   "zones": [
+    "banda",
+    "sekitar",
+    "luar"
+   ],
+   "base": 0,
+   "perKm": 0,
+   "perKg": 0,
+   "min": 0,
+   "max": 0,
+   "eta": "Siap dalam 2 jam",
+   "freeDistance": 0
+  }
+ ],
+ "districts": [
+  {
+   "name": "Kuta Alam",
+   "city": "Banda Aceh",
+   "lat": 5.564,
+   "lng": 95.329,
+   "zone": "banda",
+   "sameday": true
+  },
+  {
+   "name": "Syiah Kuala",
+   "city": "Banda Aceh",
+   "lat": 5.572,
+   "lng": 95.36,
+   "zone": "banda",
+   "sameday": true
+  },
+  {
+   "name": "Baiturrahman",
+   "city": "Banda Aceh",
+   "lat": 5.548,
+   "lng": 95.318,
+   "zone": "banda",
+   "sameday": true
+  },
+  {
+   "name": "Meuraxa",
+   "city": "Banda Aceh",
+   "lat": 5.55,
+   "lng": 95.285,
+   "zone": "banda",
+   "sameday": true
+  },
+  {
+   "name": "Lueng Bata",
+   "city": "Banda Aceh",
+   "lat": 5.538,
+   "lng": 95.34,
+   "zone": "banda",
+   "sameday": true
+  },
+  {
+   "name": "Banda Raya",
+   "city": "Banda Aceh",
+   "lat": 5.53,
+   "lng": 95.315,
+   "zone": "banda",
+   "sameday": true
+  },
+  {
+   "name": "Ulee Kareng",
+   "city": "Banda Aceh",
+   "lat": 5.552,
+   "lng": 95.352,
+   "zone": "banda",
+   "sameday": true
+  },
+  {
+   "name": "Jaya Baru",
+   "city": "Banda Aceh",
+   "lat": 5.539,
+   "lng": 95.295,
+   "zone": "banda",
+   "sameday": true
+  },
+  {
+   "name": "Kuta Raja",
+   "city": "Banda Aceh",
+   "lat": 5.578,
+   "lng": 95.315,
+   "zone": "banda",
+   "sameday": true
+  },
+  {
+   "name": "Darul Imarah",
+   "city": "Aceh Besar",
+   "lat": 5.515,
+   "lng": 95.308,
+   "zone": "sekitar",
+   "sameday": true
+  },
+  {
+   "name": "Peukan Bada",
+   "city": "Aceh Besar",
+   "lat": 5.522,
+   "lng": 95.27,
+   "zone": "sekitar",
+   "sameday": false
+  },
+  {
+   "name": "Darul Kamal",
+   "city": "Aceh Besar",
+   "lat": 5.495,
+   "lng": 95.315,
+   "zone": "sekitar",
+   "sameday": false
+  },
+  {
+   "name": "Ingin Jaya",
+   "city": "Aceh Besar",
+   "lat": 5.515,
+   "lng": 95.355,
+   "zone": "sekitar",
+   "sameday": true
+  },
+  {
+   "name": "Kuta Baro",
+   "city": "Aceh Besar",
+   "lat": 5.54,
+   "lng": 95.405,
+   "zone": "sekitar",
+   "sameday": false
+  },
+  {
+   "name": "Darussalam",
+   "city": "Aceh Besar",
+   "lat": 5.57,
+   "lng": 95.38,
+   "zone": "sekitar",
+   "sameday": true
+  },
+  {
+   "name": "Baitussalam",
+   "city": "Aceh Besar",
+   "lat": 5.6,
+   "lng": 95.39,
+   "zone": "sekitar",
+   "sameday": false
+  },
+  {
+   "name": "Krueng Barona Jaya",
+   "city": "Aceh Besar",
+   "lat": 5.535,
+   "lng": 95.37,
+   "zone": "sekitar",
+   "sameday": false
+  },
+  {
+   "name": "Lhoknga",
+   "city": "Aceh Besar",
+   "lat": 5.47,
+   "lng": 95.24,
+   "zone": "luar",
+   "sameday": false
+  },
+  {
+   "name": "Seulimeum",
+   "city": "Aceh Besar",
+   "lat": 5.37,
+   "lng": 95.58,
+   "zone": "luar",
+   "sameday": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "kucing",
+  "name": "Kucing",
+  "image": "",
+  "blurb": "Makanan, pasir, mainan",
+  "status": "aktif"
+ },
+ {
+  "id": "burung",
+  "name": "Burung",
+  "image": "",
+  "blurb": "Pakan biji & sangkar",
+  "status": "aktif"
+ },
+ {
+  "id": "ikan",
+  "name": "Ikan Hias",
+  "image": "",
+  "blurb": "Pelet & akuarium",
+  "status": "aktif"
+ },
+ {
+  "id": "kelinci",
+  "name": "Kelinci",
+  "image": "",
+  "blurb": "Hay, pelet, kandang",
+  "status": "aktif"
+ },
+ {
+  "id": "hamster",
+  "name": "Hamster",
+  "image": "",
+  "blurb": "Bedding & roda",
+  "status": "aktif"
+ },
+ {
+  "id": "marmut",
+  "name": "Marmut",
+  "image": "",
+  "blurb": "Pakan & vitamin C",
+  "status": "aktif"
+ }
+]

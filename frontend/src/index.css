@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-sage: #3e6b4f;
+  --color-sage-deep: #2c4f3a;
+  --color-sage-soft: #e3ebe2;
+  --color-orange: #f2995b;
+  --color-orange-deep: #c96a2c;
+  --color-orange-soft: #fbe6d5;
+  --color-cream: #faf7ee;
+  --color-cream-deep: #f1ebdb;
+  --color-ink: #1f2b23;
+  --color-muted: #5f6b62;
+  --color-line: #e6dfcc;
+  --color-danger: #c0392b;
+  --shadow-soft: 0 1px 2px rgb(31 43 35 / 0.04), 0 4px 16px -8px rgb(31 43 35 / 0.08);
+}
+
+@layer base {
+  html { background: var(--color-cream); color: var(--color-ink); }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  ::selection { background: var(--color-orange-soft); color: var(--color-ink); }
+  h1, h2, h3, h4 { letter-spacing: -0.02em; }
+  :focus-visible { outline: 2px solid var(--color-orange); outline-offset: 2px; }
+}
+
+@layer utilities {
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .paper {
+    background-color: var(--color-cream);
+    background-image: radial-gradient(rgb(62 107 79 / 0.05) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+  .fade-in { animation: fadeIn .35s ease both; }
+  .slide-in-left { animation: slideInLeft .28s ease both; }
+  /* Ukuran berbasis viewport, dengan fallback 100vh untuk browser lama. */
+  .h-viewport { height: 100vh; height: 100dvh; }
+  .max-h-modal { max-height: calc(100vh - 1.5rem); max-height: calc(100dvh - 1.5rem); }
+  @media (min-width: 640px) {
+    .max-h-modal { max-height: calc(100vh - 3rem); max-height: calc(100dvh - 3rem); }
+  }
+}
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+@keyframes slideInLeft { from { transform: translateX(-100%) } to { transform: none } }

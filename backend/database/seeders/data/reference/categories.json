@@ -1,0 +1,42 @@
+[
+ {
+  "id": "makanan",
+  "name": "Makanan Hewan",
+  "status": "aktif"
+ },
+ {
+  "id": "pasir",
+  "name": "Pasir & Kebersihan",
+  "status": "aktif"
+ },
+ {
+  "id": "kandang",
+  "name": "Kandang & Habitat",
+  "status": "aktif"
+ },
+ {
+  "id": "aksesori",
+  "name": "Aksesori",
+  "status": "aktif"
+ },
+ {
+  "id": "mainan",
+  "name": "Mainan",
+  "status": "aktif"
+ },
+ {
+  "id": "perawatan",
+  "name": "Perawatan",
+  "status": "aktif"
+ },
+ {
+  "id": "kesehatan",
+  "name": "Kesehatan Nonresep",
+  "status": "aktif"
+ },
+ {
+  "id": "akuarium",
+  "name": "Peralatan Akuarium",
+  "status": "aktif"
+ }
+]
